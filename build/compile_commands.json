@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/PersonalData/develop/sjjgg/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\main.dir\\main.c.obj -c D:\\PersonalData\\develop\\sjjgg\\main.c",
+  "file": "D:/PersonalData/develop/sjjgg/main.c",
+  "output": "CMakeFiles/main.dir/main.c.obj"
+},
+{
+  "directory": "D:/PersonalData/develop/sjjgg/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\main.dir\\HashMap.c.obj -c D:\\PersonalData\\develop\\sjjgg\\HashMap.c",
+  "file": "D:/PersonalData/develop/sjjgg/HashMap.c",
+  "output": "CMakeFiles/main.dir/HashMap.c.obj"
+}
+]
